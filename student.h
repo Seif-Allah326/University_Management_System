@@ -8,9 +8,12 @@ private:
     int ID;
     string department;
     string University_Email;
+    static int No_students;
 public:
     student();
     student(string n, int a, string g, string ph, string em, string c, int by, float gp, int id, string dep, string UE);
+    student(string n, int id, float gp);
+    student(string n, int id);
     ~student();
     void set_gpa(float g);
     void set_id(int id);
@@ -21,6 +24,8 @@ public:
     string get_department();
     string get_University_Email();
     string student_info();
+    bool operator == (student& s);
 };
 
+string generateTranscript(student& s);
 #endif

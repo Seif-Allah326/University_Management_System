@@ -5,9 +5,11 @@
 #include <string>
 using namespace std;
 // ofstream file("output.txt");
+int student :: No_students = 0;
 
 student::student():gpa(0.0), ID(0), department("No department!"), University_Email("No Email!")
 {
+    No_students++;
 }
 
 student::student(string n, int a, string g, string ph, string em, string c, int by, float gp, int id, string dep, string UE)
@@ -26,9 +28,29 @@ student::student(string n, int a, string g, string ph, string em, string c, int 
         ID = 0;
         // file << "Enter a valid ID!\n";
     }
+    No_students++;
 }
 
-student::~student() {}
+student :: student(string n, int id, float gp): person(n), ID(id), gpa(gp) 
+{
+    No_students++;
+}
+student :: student(string n, int id): person(n), ID(id)
+{
+    No_students++;
+}
+
+student::~student() 
+{
+    cout << "A student has destroyed\n";
+    No_students--;
+}
+
+bool student :: operator == (student& s)
+{
+    return s.get_id() == ID;
+}
+
 
 void student::set_gpa(float g)
 {
@@ -91,4 +113,14 @@ string student::student_info()
     "GPA: " + g + '\n' +
     "Department: " + department + '\n' +
     "University Email: " + University_Email + '\n';
+}
+
+
+string generateTranscript(student& s)
+{
+    string id = to_string(s.get_id()), g = to_string(s.get_gpa());
+    return "Name: " + s.get_name() + '\n' +
+    "ID: " + id + '\n' + 
+    "GPA: " + g + '\n' +
+    "Department: " + s.get_department() + '\n';
 }

@@ -7,6 +7,7 @@ using namespace std;
 ofstream file("output.txt");
 person :: person(): name("No name!"), age(0), gender("No gender!"), phone_number("No phone number!"), Email("No Email!"), country("No country!"), birth_year(0) {}
 person :: person(string n, int a, string g, string ph, string em, string c, int by): name(n), age(a), gender(g), phone_number(ph), Email(em), country(c), birth_year(by){}
+person :: person (string n): name(n){}
 person :: ~person(){}
 
 

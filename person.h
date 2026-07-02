@@ -15,6 +15,7 @@ private:
 public:
     person();
     person(string n, int a, string g, string ph, string em, string c, int by);
+    person(string n);
     ~person();
     void set_name(string n);
     void set_gender(string g);

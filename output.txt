@@ -27,6 +27,12 @@ GPA: 3.500000
 Department: ITM
 University Email: Ahmed@gmail.edu.eg
 
+Student Transcript: 
+Name: Ahmed
+ID: 11020
+GPA: 3.500000
+Department: ITM
+
 Employee information: 
 Name: Sameh
 Age: 40
