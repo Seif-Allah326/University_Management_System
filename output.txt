@@ -1,0 +1,54 @@
+Course inforamtion: 
+Name of this course is OOP.
+This course presented in English.
+Course duration is 5hr/hrs.
+The degree of this course is 100.000000 and the minimum degree to pass it is 50.000000.
+The requirments needed to enroll in the course is Programming Fundamentals.
+
+Person information: 
+Name: Ahmed
+Age: 20
+Birth year: 2006
+Gender: Male
+Country: Egypt
+Phone Number: 011-140-025-12
+E-mail: Ahmed123@gmail.com
+
+Student informaiton: 
+Name: Ahmed
+Age: 20
+Birth year: 2006
+Gender: Male
+Country: Egypt
+Phone Number: 011-140-025-12
+E-mail: Ahmed123@gmail.com
+ID: 11020
+GPA: 3.500000
+Department: ITM
+University Email: Ahmed@gmail.edu.eg
+
+Employee information: 
+Name: Sameh
+Age: 40
+Birth year: 1986
+Gender: Male
+Country: Egypt
+Phone Number: 012-140-025-12
+E-mail: Sameh405@gmail.com
+Sameh's ID: 22043
+Sameh's salary: 7500.500000
+Sameh's working hours: 8
+
+Professor information: 
+Name: Sameh
+Age: 40
+Birth year: 1986
+Gender: Male
+Country: Egypt
+Phone Number: 012-140-025-12
+E-mail: Sameh405@gmail.com
+Sameh's ID: 22043
+Sameh's salary: 7500.500000
+Sameh's working hours: 8
+DR.Sameh's department: Data Science
+DR.Sameh's research: Big Data
