@@ -12,7 +12,9 @@ employee :: employee(string n, int a, string g, string ph, string em, string c, 
     if (s < 0) salary = 0;
     if (w < 0) working_hrs = 0;
 }
+
 employee :: ~employee() {}
+
 void employee :: set_salary(float s)
 {
     if (s < 0) salary = 0;
@@ -35,12 +37,22 @@ int employee :: get_id() { return ID; }
 float employee :: get_salary() { return salary; }
 int employee :: get_working_hrs() { return working_hrs; }
 
-string employee :: employee_info()
+string employee :: member_info()
 {
     string id = to_string(ID), sal = to_string(salary), hrs = to_string(working_hrs);
     string name = person::get_name();
-    return person::person_info() +
+    return person::member_info() +
     name + "'s ID: " + id + '\n' +
     name + "'s salary: " + sal + '\n' +
     name + "'s working hours: " + hrs + '\n';
 }
+
+string employee :: introduce_yourself()
+{
+    string salary = to_string(get_salary()), hrs = to_string(get_working_hrs());
+    return "Name: " + get_name() + '\n' +
+    "Salary: " + salary + '\n' + 
+    "Working hours: " + hrs + '\n';
+}
+
+bool employee :: operator==(employee& e) { return e.get_id() == ID; }

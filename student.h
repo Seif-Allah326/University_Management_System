@@ -23,9 +23,11 @@ public:
     int get_id();
     string get_department();
     string get_University_Email();
-    string student_info();
+    string member_info();
+    string introduce_yourself();
     bool operator == (student& s);
 };
 
 string generateTranscript(student& s);
+
 #endif

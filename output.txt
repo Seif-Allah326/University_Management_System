@@ -5,15 +5,6 @@ Course duration is 5hr/hrs.
 The degree of this course is 100.000000 and the minimum degree to pass it is 50.000000.
 The requirments needed to enroll in the course is Programming Fundamentals.
 
-Person information: 
-Name: Ahmed
-Age: 20
-Birth year: 2006
-Gender: Male
-Country: Egypt
-Phone Number: 011-140-025-12
-E-mail: Ahmed123@gmail.com
-
 Student informaiton: 
 Name: Ahmed
 Age: 20
@@ -58,3 +49,21 @@ Sameh's salary: 7500.500000
 Sameh's working hours: 8
 DR.Sameh's department: Data Science
 DR.Sameh's research: Big Data
+
+Printing data using polymorphism: 
+
+Ahmed introudces himself: 
+Name: Ahmed
+ID: 11020
+GPA: 3.500000
+
+Sameh introudces himself: 
+Name: Sameh
+Salary: 7500.500000
+Working hours: 8
+
+Sameh introudces himself: 
+Name: Sameh
+Salary: 7500.500000
+Department: Data Science
+

@@ -31,7 +31,10 @@ public:
     string get_country();
     string get_Email();
     string get_name();
-    string person_info();
+    // pure virtual function
+    virtual string member_info() = 0;
+    virtual string introduce_yourself() = 0;
+    bool operator == (person& p);
 };
 
 #endif

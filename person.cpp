@@ -92,7 +92,7 @@ string person :: get_country(){ return country; }
 string person :: get_gender(){ return gender; }
 string person :: get_Email(){return Email; }
 string person :: get_phone_number(){ return phone_number; }
-string person :: person_info()
+string person :: member_info()
 {
     string a = to_string(age), b = to_string(birth_year);
     return "Name: " + name + '\n' +
@@ -104,3 +104,6 @@ string person :: person_info()
     "E-mail: " + Email + '\n';
 
 }
+
+
+bool person :: operator==(person& p) { return p.Email == Email; }

@@ -17,7 +17,27 @@ public:
     int get_id();
     float get_salary();
     int get_working_hrs();
-    string employee_info();
+    string member_info();
+    string introduce_yourself();
+    float payroll();
+    bool operator == (employee& e);
 };
 
+class admin : employee
+{
+    public:
+        float payroll(int overtime)
+        {
+            return get_salary() + overtime;
+        }
+};
+
+class part_time : employee
+{
+    public:
+        float payroll()
+        {
+            return get_salary() * get_working_hrs();
+        }
+};
 #endif

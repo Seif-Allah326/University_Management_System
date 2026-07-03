@@ -42,7 +42,6 @@ student :: student(string n, int id): person(n), ID(id)
 
 student::~student() 
 {
-    cout << "A student has destroyed\n";
     No_students--;
 }
 
@@ -105,16 +104,24 @@ string student::get_department()
     return department;
 }
 
-string student::student_info()
+string student::member_info()
 {
     string g = to_string(gpa), i = to_string(ID);
-    return person_info() + 
+    return person::member_info() + 
     "ID: " + i + '\n' +
     "GPA: " + g + '\n' +
     "Department: " + department + '\n' +
     "University Email: " + University_Email + '\n';
 }
 
+
+
+string student :: introduce_yourself()
+{
+    return "Name: " + get_name() + '\n' +
+    "ID: " + to_string(get_id()) + '\n' +
+    "GPA: " + to_string(get_gpa()) + '\n';
+}
 
 string generateTranscript(student& s)
 {
